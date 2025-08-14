@@ -1,5 +1,4 @@
 const express = require("express");
-const cors = require("cors");
 const app = express();
 require("dotenv").config();
 const { IntializeConnection } =  require("./db/db.connect");
@@ -7,6 +6,7 @@ const Movie = require("./models/movie.models");
 
 app.use(express.json());
 
+const cors = require("cors");
 const corsOptions = {
   origin: "*",
   credentials: true,
